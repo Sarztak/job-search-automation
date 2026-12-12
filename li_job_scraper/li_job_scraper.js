@@ -5,7 +5,7 @@
 // ══════════════════════════════════════════════════════════════════════════════
 
 // posted time limit in days
-const postedTimeLimit = 3;
+const postedTimeLimit = 2;
 
 // right panel load TIMEOUT
 const RIGHT_PANEL_LOAD_TIME = 1000;
@@ -43,12 +43,12 @@ const TITLE_EXCLUDE = [
 
 // ── Right panel: company name exclusions ──────────────────────────────────────
 const COMPANY_EXCLUDE = [
-    "dataannotation", "booz allen hamilton", "inside higher ed", "tiktok", "ara", "microsoft", "handshake", "jobs via dice", "jobright.ai", "emonics llc", "hackajob", "haystack", "apex systems", "alignerr", "meta", "apple", "amazon", "netflix", "google", "openai", "doordash", "shipt", "affirm", "thermo fisher scientific", "tata consultancy services", "alvarez & marsal", "scale.jobs", "qualcomm", "lyft", "synergisticit", "jpmorgan", "remotehunter", "tech consulting", "talentally"
+    "dataannotation", "booz allen hamilton", "inside higher ed", "tiktok", "ara", "microsoft", "handshake", "jobs via dice", "jobright.ai", "emonics llc", "hackajob", "haystack", "apex systems", "alignerr", "meta", "apple", "amazon", "netflix", "google", "openai", "doordash", "shipt", "affirm", "thermo fisher scientific", "tata consultancy services", "alvarez & marsal", "scale.jobs", "qualcomm", "lyft", "synergisticit", "jpmorgan", "remotehunter", "tech consulting", "talentally", "hirepower staffing solution", "hirefeed", "jack & jill", "Scribd, Inc."
 ];
 
 // ── Right panel: job description keyword exclusions ───────────────────────────
 const DESCRIPTION_EXCLUDE = [
-    "sponsorship", "sponsoring", "tsa", "tsc/sci", "polygraph", "clearance", "clearances", "green card", "must be a us citizen", "must be a u.s. citizen", "us citizenship", "u.s. citizenship", "us work authorization", "u.s. work authorization", "permanent resident", "u.s. citizens", "us citizens", "national security", "ts/sci", "will not sponsor"
+    "sponsorship", "sponsoring", "tsa", "tsc/sci", "polygraph", "clearance", "clearances", "green card", "must be a us citizen", "must be a u.s. citizen", "us citizenship", "u.s. citizenship", "us work authorization", "u.s. work authorization", "permanent resident", "u.s. citizens", "us citizens", "national security", "ts/sci", "will not sponsor", "sponsored work authorization", "employment-based visa", "does not sponsor", "unable to sponsor", "employment visa"
 ];
 
 // ── Right panel: experience year pattern to exclude ───────────────────────────
@@ -62,7 +62,7 @@ const DESCRIPTION_EXCLUDE = [
 // so a negative look behind was included with the assumptions that 2-4 won't have
 // space after dash/ em dash part.
 // a negative lookbehind to exclude cases where the number is preceded by a lower number and a dash
-const EXPERIENCE_EXCLUDE =/(?<![–\-\d])\b(?:[3-9]|1\d)(?:\+|\s*[–-]\s*\d+)?\+?\s*years\b/i;
+const EXPERIENCE_EXCLUDE =/(?<![–\-\d])\b(?:[4-9]|1\d)(?:\+|\s*[–-]\s*\d+)?\+?\s*years\b/i;
 
 // ══════════════════════════════════════════════════════════════════════════════
 // VISUALS
